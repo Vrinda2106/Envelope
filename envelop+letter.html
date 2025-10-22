@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Envelope+Letter</title>
+    <link rel="stylesheet" href="C:\Users\HP\OneDrive\Desktop\build\CODING\projects\personal\poem\ishi.css">
+</head>
+<body>
+    
+
+<div class="container">
+    <div class="envelope-wrapper">
+        <div class="envelope">
+            <div class="letter">
+                <p id="text">
+                    
+       //Write the text here//
+
+    </p>
+                                          
+                                 </div>
+                       </div>
+                       
+                </div> 
+                
+        </div>
+
+<script>
+        const envelopeWrapper = document.querySelector('.envelope-wrapper');
+
+        // Check if the element exists to prevent errors if HTML structure changes
+        if (envelopeWrapper) {
+            envelopeWrapper.addEventListener('click', () => {
+                envelopeWrapper.classList.toggle('open');
+            });
+        }
+    </script>
+</body>
+</html>
